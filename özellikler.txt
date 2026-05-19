@@ -1,0 +1,61 @@
+🛡️ Moderasyon
+- Yasaklama, atma, susturma, uyarı ekleme/görüntüleme
+- Toplu mesaj silme
+- Otomatik moderasyon: link engeli, spam engeli, küfür filtresi
+- Küfür listesi yönetimi (ekle/çıkar/listele)
+- Anti‑raid koruması (ani üye akınında otomatik önlem)
+- Moderasyon log kanalı ayarı
+
+📈 Seviye & Profil
+- Mesaj başına XP kazanma, seviye atlama
+- Seviye sıralaması
+- Seviyeye göre otomatik rol verme
+- Mesaj sayısına göre otomatik rol (100, 250, 1000…)
+- Detaylı kullanıcı profili: mesaj sayısı, ses süresi, davet bilgisi
+
+🎵 Müzik
+- YouTube linki veya arama ile şarkı çalma
+- Şarkı sırası, atlama, durdurma, ses ayarı
+- Müzik komutlarını belirli bir kanala kilitleme
+
+🤖 Yapay Zeka (OpenAI)
+- /ai veya !ai ile ChatGPT’ye soru sorma
+- Belirli bir kanalda otomatik AI cevaplama
+
+🎟️ Ticket Sistemi
+- Ticket paneli oluşturma, butonla bilet açma
+- Özel ticket kanalı, kapatma butonu
+
+🎉 Çekiliş
+- Zaman ayarlı çekiliş başlatma
+- Erken bitirme, yeniden kazanan çekme
+
+👥 Davet Takip & Ödüller
+- Kimin kaç davet yaptığını takip
+- Davet sıralaması
+- Belirli davete ulaşanlara otomatik rol verme
+
+💾 Sunucu Yedekleme
+- Anlık yedek alma ve geri yükleme
+- Her gün belirlenen saatte otomatik yedekleme
+
+🎤 Sesli Oda Yönetimi
+- Özel geçici ses odası oluşturma kanalı
+- Ses süresi takibi (profili zenginleştirir)
+
+⚙️ Karşılama & Ayarlar
+- Hoşgeldin / görüşürüz mesajları (kanal ve özel mesaj)
+- Otorol, DM hoşgeldin mesajı
+- Log kanalları (mesaj silme/düzenleme, üye katılma/ayrılma, ses)
+- Sunucu istatistikleri (üye, bot, çevrimiçi) ses kanalında gösterim
+
+🎮 Eğlence & Oyunlar
+- Yazı‑tura, zar, 8ball, fal
+- Slot makinesi, blackjack, sayı tahmin oyunu
+- Etkileşim komutları (sarıl, öp, tokat, dalga geç, selam)
+
+📌 Diğer
+- Özel komut (tag) sistemi (tetikleyici → cevap)
+- AFK modu
+- Sunucu ve kullanıcı bilgi komutları
+- 7/24 çalışması için Express tabanlı web sunucusu
